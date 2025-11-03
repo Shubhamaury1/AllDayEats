@@ -1,0 +1,6 @@
+@BiteMeBaby_HostAddress = http://localhost:5063
+
+GET {{BiteMeBaby_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
